@@ -1,0 +1,1 @@
+Welcome to the make-the-journey-map wiki!
