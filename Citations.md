@@ -7,3 +7,5 @@ They may be used for the map. Or maybe not. 🤷‍♂️
 - https://www.linkedin.com/pulse/double-half-quarter-lesson-from-book-richard-david-knott/
 - https://www.thoughtworks.com/insights/articles/demystifying-conways-law
 - https://www.michaelnygard.com/blog/2017/12/the-entity-service-antipattern/
+- https://www.scrum.org/resources/blog/balancing-autonomy-accountability
+- https://medium.com/@richardlennox/balancing-autonomy-and-alignment-with-accountability-3a0dabe98a95
