@@ -8,6 +8,6 @@ They may be used for the map. Or maybe not. 🤷‍♂️
 - https://www.thoughtworks.com/insights/articles/demystifying-conways-law
 - https://www.michaelnygard.com/blog/2017/12/the-entity-service-antipattern/
 - https://www.scrum.org/resources/blog/balancing-autonomy-accountability
-- https://medium.com/@richardlennox/balancing-autonomy-and-alignment-with-accountability-3a0dabe98a95
 - https://martinfowler.com/bliki/AlignmentMap.html
 - https://martinfowler.com/articles/products-over-projects.html
+- https://martinfowler.com/articles/microservice-trade-offs.html
