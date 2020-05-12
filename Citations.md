@@ -11,4 +11,4 @@ They may be used for the map. Or maybe not. 🤷‍♂️
 - https://martinfowler.com/bliki/AlignmentMap.html
 - https://martinfowler.com/articles/products-over-projects.html
 - https://martinfowler.com/articles/microservice-trade-offs.html
-- https://www.youtube.com/watch?v=wgdBVIX9ifA
+- https://www.youtube.com/watch?v=wgdBVIX9ifA&t=210s
