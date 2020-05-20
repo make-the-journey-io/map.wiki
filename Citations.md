@@ -11,7 +11,7 @@ They may be used for the map. Or maybe not. 🤷‍♂️
 - https://martinfowler.com/bliki/AlignmentMap.html
 - https://martinfowler.com/articles/products-over-projects.html
 - https://martinfowler.com/articles/microservice-trade-offs.html
-- https://www.youtube.com/watch?v=wgdBVIX9ifA&t=210s
+- [GOTO 2014 • Microservices • Martin Fowler ](https://www.youtube.com/watch?v=wgdBVIX9ifA&t=210s)
 - https://medium.com/@MTorygreen/building-an-agile-organization-9d7c05af2801
 - https://www.thoughtworks.com/insights/articles/how-implement-hypothesis-driven-development
-- https://www.youtube.com/watch?v=haejb5rzKsM&feature=youtu.be
+- [YouTube: Monoliths vs Microservices is Missing the Point—Start with Team Cognitive Load - Team Topologies](https://www.youtube.com/watch?v=haejb5rzKsM&feature=youtu.be)
