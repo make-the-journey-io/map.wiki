@@ -17,6 +17,8 @@ They may be used for the map. Or maybe not. 🤷‍♂️
 - https://www.thoughtworks.com/insights/articles/how-implement-hypothesis-driven-development
 - https://mojdigital.blog.gov.uk/2020/01/23/discovery-at-the-ministry-of-justice/
 - https://docs.microsoft.com/en-us/dotnet/architecture/microservices/architect-microservice-container-applications/distributed-data-management
+- https://docs.microsoft.com/en-us/dotnet/architecture/microservices/architect-microservice-container-applications/data-sovereignty-per-microservice
+- https://microservices.io/patterns/data/saga.html
 
 ### Videos
 
