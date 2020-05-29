@@ -16,6 +16,7 @@ They may be used for the map. Or maybe not. 🤷‍♂️
 - https://medium.com/@MTorygreen/building-an-agile-organization-9d7c05af2801
 - https://www.thoughtworks.com/insights/articles/how-implement-hypothesis-driven-development
 - https://mojdigital.blog.gov.uk/2020/01/23/discovery-at-the-ministry-of-justice/
+- https://docs.microsoft.com/en-us/dotnet/architecture/microservices/architect-microservice-container-applications/distributed-data-management
 
 ### Videos
 
